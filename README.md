@@ -45,4 +45,4 @@ Since this repo is actively being worked on, the following material is what is p
 - Object-Oriented Programming
     - TBD
 
-Please note that this roadmap is subject to change and is not finalized. It will be adjusted to be suit learning sucess.
+Please note that this roadmap is subject to change and is not finalized. It will be adjusted as needed.
