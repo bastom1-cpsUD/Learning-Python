@@ -20,7 +20,7 @@ This introductory material repository begins with this `README.md` (which means 
 - Code templates for assignments/projects
 - Case Study
 
-Included in this repository's root is the textbook that will be used to teach each major concept. We will be using Allen B. Downey's `Think Python: How to Think Like a Computer Scientist`. While recommended passages will be prescribed, the nature of this textbook is to introduce material in bite size peices. This is amazing for getting an inital understanding, but you will find that often additional material will be provided to better engage with the concepts and emphasize certain topics.
+Included in this repository's root is the textbook that will be used to teach each major concept. We will be using Allen B. Downey's `Think Python: How to Think Like a Computer Scientist`. While recommended passages will be prescribed, the nature of this textbook is to introduce material in bite size peices. This is amazing for getting an initial understanding, but you will find that often additional material will be provided to better engage with the concepts, emphasize certain topics, and provide hands-on activities so you apply what you learn.
 
 ## Under Construction
 Since this repo is actively being worked on, the following material is what is planned to be presented:
