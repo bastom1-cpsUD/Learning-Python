@@ -34,6 +34,7 @@ rectangle_report()
 # Question 3: keeping input, calculation, and output separate means
 # calculate_area can be reused anywhere, no matter where the numbers come from.
 #
-# Question 4: while calculate_area runs, it holds length, width, and area.
-# rectangle_report holds its own length and width (its area doesn't exist yet,
-# because calculate_area hasn't returned).
+# Question 4: there are three frames while calculate_area runs:
+#     __main__          (no variables of its own in this script)
+#     rectangle_report  length, width  (its area doesn't exist yet)
+#     calculate_area    length, width, area

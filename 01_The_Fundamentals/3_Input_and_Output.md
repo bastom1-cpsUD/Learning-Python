@@ -163,4 +163,4 @@ When you're done, compare with [`sample_code/greeting.py`](sample_code/greeting.
 
 Your programs can now hold a conversation: ask questions, do something with the answers, and report back. But imagine you want to ask the same kind of question and do the same calculation three times. You'd end up copying and pasting the same lines over and over. In the next guide, you'll learn a much better way: **functions**.
 
-**Next:** Read Chapter 3 of Think Python, Sections 3.1 to 3.8 (stop at 3.9, Stack Diagrams), then continue to [Guide 4: Functions](4_Functions.md).
+**Next:** Read Chapter 3 of Think Python (all sections), then continue to [Guide 4: Functions](4_Functions.md).

@@ -1,6 +1,6 @@
 # Guide 4: Functions
 
-**Reading:** Think Python, Chapter 3: Functions, Sections 3.1 to 3.8 (stop before 3.9, Stack Diagrams)
+**Reading:** Think Python, Chapter 3: Functions (all sections)
 
 ## What You Will Do
 
@@ -161,7 +161,18 @@ print('Outside:', result)    # Outside: 30
 
 And how do you get a value into a function? **Pass it as an argument.** Parameters and return values are the front door and back door of a function. They are the only (good) way for information to move in and out.
 
-A helpful way to picture this: each time a function is called, Python gives it its own private scratch space for its variables. When the function returns, that scratch space is thrown away. (The textbook formalizes this picture as a *stack diagram* in Section 3.9, which we'll come back to in Module 2 when it matters most, for recursion.)
+### Stack diagrams
+
+The textbook (Section 3.9) gives a way to picture this, the **stack diagram**. Each function call gets its own box, called a **frame**, that holds its local variables. Frames are stacked in the order the functions were called, with the function that started everything at the top (the textbook labels it `__main__`). When a function returns, its frame is thrown away, along with every variable in it.
+
+For example, while `square(5)` from earlier is running, the stack looks like this:
+
+```
+__main__   |  (variables created at the top level of the script)
+square     |  x --> 5
+```
+
+Stack diagrams will matter even more in Module 2, when functions start calling themselves (recursion). Practice drawing one in the exercise below.
 
 ## Practice: The Function Chain
 
@@ -225,7 +236,7 @@ rectangle_report()
 1. Inside `calculate_area`, try to `print(area)` after the function's `return` line. What happens, and why?
 2. After the three calls at the bottom of the script, add `print(length)`. What error do you get? Which function did `length` belong to?
 3. Could `calculate_area` call `input()` itself instead of receiving parameters? Why might keeping input, calculation, and output separate be a better design? (Hint: what if you later wanted to compute an area from numbers read from a file instead of typed by a person?)
-4. While `calculate_area` is running, which variables exist inside it? Which variables exist inside `rectangle_report` at that same moment?
+4. Draw a stack diagram for the moment when `calculate_area` is running. How many frames are there, and which variables are in each?
 
 When you're done, compare with [`sample_code/function_chain.py`](sample_code/function_chain.py).
 
