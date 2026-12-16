@@ -45,7 +45,7 @@ Work through the steps below in order. Each reading sets up the guide that follo
 
 ### Part 3: Functions
 
-- [ ] **Read** Think Python, Chapter 3: *Functions*, Sections 3.1 to 3.8 (stop before 3.9, *Stack Diagrams*)
+- [ ] **Read** Think Python, Chapter 3: *Functions* (the whole chapter)
 - [ ] **Guide:** [Functions](4_Functions.md)
     - See how functions remove repeated code
     - Practice: build a function chain (prompt for input, then calculate, then print)
