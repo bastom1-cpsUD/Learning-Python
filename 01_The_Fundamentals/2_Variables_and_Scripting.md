@@ -159,7 +159,7 @@ Choose names that describe what the value *means*. `hourly_wage` is much easier 
 
 ### Comments
 
-As your scripts grow, leave notes for yourself (and others) explaining *why* the code does what it does. Anything after a `#` is a **comment**, and Python ignores it:
+As your scripts grow, leave notes for yourself (and others) explaining *why* the code does what it does. This is really important for understanding code later on in your career, and a healthy practice that should always be followed, even when code seems really simple. Anything after a `#` is a **comment**, and Python ignores it:
 
 ```python
 # compute the percentage of the hour that has elapsed
