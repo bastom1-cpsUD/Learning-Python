@@ -1,23 +1,22 @@
-# Module 1: The Fundamentals
+# Module 1 - The Fundamentals: Variables, Expressions, and Functions
 
-Variables, Expressions, and Functions
-
-## Introduction
-
-Every program, no matter how large, is built from a handful of small ideas: values, the names we give them, the operations we perform on them, and the functions we wrap them in. This module introduces those ideas one at a time. You will start by talking to Python directly through the interpreter, move on to writing scripts that live in their own files, learn how a program talks with its user through input and output, and finally learn how functions let you write a piece of logic once and use it as many times as you need. The module ends with a small but complete program: a savings calculator that brings all of these pieces together.
+In this module, you will learn the basics of programming in Python. First, you will be presented with the concept of variables and memory on a computer. Then, you will learn more about variable assignment, re-assignment, and scope. Finally, you will look at elementary input and output (commonly referred to as IO) methods to add interactivity to your programs.
 
 ## Learning Outcomes
 
-By the end of this module, you should be able to:
+After completing this module, you should be able to:
 
-- Check your Python version and use the interactive interpreter for quick calculations
-- Explain the difference between running code line by line in the interpreter and running a script
-- Navigate to a folder in the terminal and run a script with `python filename.py`
-- Assign values to variables and use them in arithmetic expressions
-- Combine and repeat strings with `+` and `*`
-- Read text and numbers from the user with `input()`, and display results with `print()`
-- Define and call functions that take parameters and return values
-- Explain why variables created inside a function only exist while that function runs
+- Follow basic computer science concepts
+    - Describe what a program is
+    - Highlight the difference between natural and formal languages
+    - Describe the relationship between values, types, and variables
+    - Explain variable scoping, flow of execution, and parameters vs. arguments
+
+- Code with Python via the interpreter and scripting
+    - Define useful and descriptive variables
+    - Perform simple variable assignments and calculations
+    - Perform basic string operations
+    - Define simple non-fruitful functions
 
 ## Roadmap
 
