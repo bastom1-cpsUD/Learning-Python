@@ -7,7 +7,7 @@ It is important to understand a few things before we begin:
 - Programming is a skill. Just like any other talent one can cultivate, programming takes consistent effort. Many programming problems are tackled by breaking down big operations into small procedural steps. When in doubt, think big first, then color in the gaps with more details later.
 
 - Programming is an art form. Like writing, each person has their own style for programming. General concepts and paradigms will shape your view of how to program "properly"; however, your code will always bear some resemblance to your thought process, just like how one's writing will bear resemblance to their voice.
-- There is never a right or wrong approach. It is important to emphasize this when beginning to seriously program. Unlike other subjects, there is not always a right approach to a problem. There may be a more efficient solution; however, in the beginning, the most important thing is to get your program to do what it was made for. Optimizations can come at a later point.
+- There is never a right or wrong approach. It is important to emphasize this when beginning to seriously program. Unlike other subjects, there is not a perfectly correct approach to a problem. There may be a more efficient solution; however, in the beginning, the most important thing is to get your program to do what it was made for. Optimizations can come at a later point.
 
 At the end of the day, programming is simply one of many tools that you will find useful in your career. At the bare minimum, if you never find yourself programming in the future, programming logic is a great mental exercise that benefits problem-solving skills, and can provide a new framework for tackling big problems.
 
