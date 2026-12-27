@@ -1,6 +1,6 @@
-# Module 2 - Rise & Repeat: Recursion, Valued Functions, and Iteration
+# Module 2 - Rinse & Repeat: Recursion, Valued Functions, and Iteration
 
-In this module, you will learn intermediate topics of programming in Python. First, you will be presented with boolean expressions and the conditional execution of code. Then, you will learn more more about an alternative problem-solving tactic: recursion. Finally, you will explore further explore iterative algorithms and abstraction.
+In this module, you will learn intermediate topics of programming in Python. First, you will be presented with boolean expressions and the conditional execution of code. Then, you will learn more about an alternative problem-solving tactic: recursion. Finally, you will further explore iterative algorithms and abstraction with the `while` loop.
 
 ## Learning Outcomes
 
@@ -8,65 +8,80 @@ After completing this module, you should be able to:
 
 - Create boolean expressions to fit a programming problem
     - Describe what boolean inputs are required to trigger conditional execution of code
-    - Utilize logical operators such as and, or, and not
+    - Utilize logical operators such as `and`, `or`, and `not`
     - Define cases to solve a certain problem
 
 - Define recursive solutions for basic problems
     - Define a base case and recursive case for naturally recursive problems
-    - Explore recursion scenarios through the Seripinski Triangle Case Study
+    - Trace a recursive function by hand
+    - Explore recursion through the Sierpinski Triangle assignment
 
-- Utilize the while statement to handle repetitive tasks
-    - Identify situations in which a while statement will be useful
-    - Identify termination conditions needed to escape the loop to prevent infinite recursion
+- Utilize the `while` statement to handle repetitive tasks
+    - Identify situations in which a `while` statement will be useful
+    - Identify the termination condition needed to escape the loop and prevent an infinite loop
+    - Verify user input, and repeat a question until the answer is valid
+    - Compare floating-point numbers safely with an epsilon value
 
 ## Roadmap
 
 Work through the steps below in order. Each reading sets up the guide that follows it, so finish the reading before opening the guide. Check off each box as you go.
 
-### Part 1: The Way of the Program
+### Part 1: Conditionals
 
-- [ ] **Read** Think Python, Chapter 1: *The Way of the Program*
-- [ ] **Guide:** [Hello World and the Interpreter](1_Hello_World_Interpreter.md)
-    - Check your Python version and start the interpreter
-    - Run your first `print("Hello, World!")`
-    - Use the interpreter as a calculator (`+`, `-`, `*`, `/`, `**`)
+- [ ] **Read** Think Python, Chapter 5: *Conditionals and Recursion* (the whole chapter)
+- [ ] **Guide:** [Conditionals](1_Conditionals.md)
+    - Use `if`, `elif`, and `else` to handle simple problems
+    - First example: build a simple grade calculator
+    - Practice A: solve simple problems with conditionals
+    - Practice B: work out when a task calls for `and`, `or`, or `not`
 
-### Part 2: Variables, Expressions, and Statements
+### Part 2: Recursion
 
-- [ ] **Read** Think Python, Chapter 2: *Variables, Expressions and Statements*
-- [ ] **Guide:** [Variables and Scripting](2_Variables_and_Scripting.md)
-    - Warm-up: navigate the terminal with `ls`, `cd`, and `..`
-    - Write a script in its own file and run it with `python filename.py`
-    - Practice A: assign variables, write equations with them, and print the results
-    - Practice B: build and repeat strings with `+` and `*`
-- [ ] **Guide:** [Input and Output](3_Input_and_Output.md) (continues the Chapter 2 material, no new reading)
-    - Read a string and an integer from the user
-    - Practice: write a program that prints "Hello *name*, you are *age* years old."
+- [ ] **Review** Think Python, Chapter 5, from *Recursion* through *Infinite Recursion*
+- [ ] **Read** Think Python, Chapter 6: *Fruitful Functions* (the whole chapter)
+- [ ] **Guide:** [Recursion](2_Recursion.md)
+    - Identify the base case and the recursive case
+    - Work through factorial, the call stack, and the Fibonacci sequence
+    - Practice A: write your own recursive functions
+    - Practice B: trace recursive calls by hand
 
-### Part 3: Functions
+### Part 3: While Loops
 
-- [ ] **Read** Think Python, Chapter 3: *Functions* (the whole chapter)
-- [ ] **Guide:** [Functions](4_Functions.md)
-    - See how functions remove repeated code
-    - Practice: build a function chain (prompt for input, then calculate, then print)
-    - Explore how variables inside a function are temporary
+- [ ] **Read** Think Python, Chapter 7: *Iteration* (the whole chapter)
+- [ ] **Guide:** [While Loops](3_While_Loops.md)
+    - See how a loop can run forever, and why its termination condition matters as much as a base case does in recursion
+    - Practice A: print out numbers with a `while` loop
+    - Practice B: verify input, and repeat a question until the answer is right
+- [ ] **Revisit** your [Basic Savings Calculator](../01_The_Fundamentals/5_Project_Savings_Calculator.md) from Module 1 (Practice C in the While Loops guide)
+    - Run it and enter wrong values on purpose to see what happens
+    - Add input verification to **your own** copy of the project
+    - Test it again with the same wrong values to see how it handles them now
 
-### Part 4: Mini Project
+### Part 4: Assignment
 
-- [ ] **Project:** [Basic Savings Calculator](5_Project_Savings_Calculator.md)
-    - Ask for a name, an account balance, and an interest rate
-    - Use daily compounding to find the balance after 1, 5, and 10 years
-    - Start from the template in [`templates/savings_calculator.py`](templates/savings_calculator.py)
+- [ ] **Assignment:** [Sierpinski Triangle](4_Assignment_Sierpinski_Triangle.md)
+    - Write the recursive logic that draws the triangle
+    - Start from the template in [`templates/sierpinski_triangle.py`](templates/sierpinski_triangle.py)
+    - The window and drawing (GUI) code is already written. You do not need to understand it, only to fill in the logic
+
+### Part 5: Project
+
+- [ ] **Project:** [Square Root Approximation](5_Project_Square_Root.md)
+    - Approximate square roots with Newton's method
+    - Learn why rounding makes `==` unsafe for floating-point numbers
+    - Choose an epsilon value to decide when two floating-point numbers are close enough to be equal
+    - Start from the template in [`templates/square_root.py`](templates/square_root.py)
 
 ## Module Contents
 
 | File | What it is |
 | --- | --- |
 | `README.md` | This roadmap |
-| `1_Hello_World_Interpreter.md` | Guide 1: the interpreter, Hello World, and calculations |
-| `2_Variables_and_Scripting.md` | Guide 2: terminal navigation, scripts, variables, and strings |
-| `3_Input_and_Output.md` | Guide 3: `input()` and `print()` |
-| `4_Functions.md` | Guide 4: defining functions, scope, and the function chain |
-| `5_Project_Savings_Calculator.md` | Mini project instructions |
+| `1_Conditionals.md` | Guide 1: boolean expressions, `if`/`elif`/`else`, and logical operators |
+| `2_Recursion.md` | Guide 2: base cases, recursive cases, and tracing |
+| `3_While_Loops.md` | Guide 3: `while` loops, termination, and input verification |
+| `4_Assignment_Sierpinski_Triangle.md` | Assignment instructions |
+| `5_Project_Square_Root.md` | Project instructions |
+| `images/` | Picture used in the assignment |
 | `sample_code/` | Finished examples that go with the guides |
-| `templates/` | Starter code for the mini project |
+| `templates/` | Starter code for the assignment and the project |
