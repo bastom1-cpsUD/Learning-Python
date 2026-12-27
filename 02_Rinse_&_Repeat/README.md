@@ -31,8 +31,9 @@ Work through the steps below in order. Each reading sets up the guide that follo
 - [ ] **Read** Think Python, Chapter 5: *Conditionals and Recursion* (the whole chapter)
 - [ ] **Guide:** [Conditionals](1_Conditionals.md)
     - Use `if`, `elif`, and `else` to handle simple problems
-    - First example: build a simple grading calculator
-    - Practice: solve related problems, and work out when a task calls for `and` or `or`
+    - First example: build a simple grade calculator
+    - Practice A: solve simple problems with conditionals
+    - Practice B: work out when a task calls for `and`, `or`, or `not`
 
 ### Part 2: Recursion
 
@@ -40,8 +41,9 @@ Work through the steps below in order. Each reading sets up the guide that follo
 - [ ] **Read** Think Python, Chapter 6: *Fruitful Functions* (the whole chapter)
 - [ ] **Guide:** [Recursion](2_Recursion.md)
     - Identify the base case and the recursive case
-    - Work through recursion problems, such as the Fibonacci sequence
-    - Practice: trace recursive calls by hand
+    - Work through factorial, the call stack, and the Fibonacci sequence
+    - Practice A: write your own recursive functions
+    - Practice B: trace recursive calls by hand
 
 ### Part 3: While Loops
 
@@ -50,7 +52,7 @@ Work through the steps below in order. Each reading sets up the guide that follo
     - See how a loop can run forever, and why its termination condition matters as much as a base case does in recursion
     - Practice A: print out numbers with a `while` loop
     - Practice B: verify input, and repeat a question until the answer is right
-- [ ] **Revisit** your [Basic Savings Calculator](../01_The_Fundamentals/5_Project_Savings_Calculator.md) from Module 1 (instructions are in the While Loops guide)
+- [ ] **Revisit** your [Basic Savings Calculator](../01_The_Fundamentals/5_Project_Savings_Calculator.md) from Module 1 (Practice C in the While Loops guide)
     - Run it and enter wrong values on purpose to see what happens
     - Add input verification to **your own** copy of the project
     - Test it again with the same wrong values to see how it handles them now
@@ -80,5 +82,6 @@ Work through the steps below in order. Each reading sets up the guide that follo
 | `3_While_Loops.md` | Guide 3: `while` loops, termination, and input verification |
 | `4_Assignment_Sierpinski_Triangle.md` | Assignment instructions |
 | `5_Project_Square_Root.md` | Project instructions |
+| `images/` | Picture used in the assignment |
 | `sample_code/` | Finished examples that go with the guides |
 | `templates/` | Starter code for the assignment and the project |

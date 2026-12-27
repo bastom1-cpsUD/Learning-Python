@@ -30,7 +30,7 @@ Since this repo is actively being worked on, the following material is what is p
     - Basic Savings Calculator Project
 
 - Rinse & Repeat: Recursion, Valued Functions, and Iteration
-    - Conditional Expressions (with a Simple Grading Calculator)
+    - Conditional Expressions (with a Simple Grade Calculator)
     - Recursion and Tracing
     - While Loops and Input Verification
     - Sierpinski Triangle Assignment
